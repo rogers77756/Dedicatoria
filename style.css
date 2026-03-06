@@ -1,0 +1,146 @@
+*{
+ text-align: center;
+ font-family: "Roboto", sans-serif;
+ color: white;
+}
+
+body{
+ background:linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+ display: flex;
+ flex-direction: column;
+align-items: center;
+}
+
+
+
+iframe{
+border-radius: 20px;
+box-shadow: 0 20px 50px #1e293b;
+ backdrop-filter: blur(10px); 
+ border: 1px solid #1e293b;
+
+}
+
+img{
+ width: 250px;
+ height: 250px;
+ display: block;
+margin: 0 auto;
+}
+
+button{
+ background-color: transparent;
+ border: none;
+width: 300px;
+ height: 300px;
+ border-radius: 50%;
+ transition: all 0.8s ease;
+}
+
+button:hover {
+ background-color: rgba(255, 255, 255, 0.1);
+ border: 1px solid rgba(255, 255, 255, 0.4);
+ transform: scale(1.05);
+ cursor: pointer;
+}
+.contenedor{
+ width: auto;
+ height: auto;
+background-color:rgba(30, 41, 59, 0.7);
+ border-radius: 10px;
+ align-items: center;
+align-self: center;
+align-content: center;
+ backdrop-filter: blur(10px); 
+border: 1px solid rgba(255, 255, 255, 0.2);
+ border-radius: 24px; 
+ backdrop-filter: blur(12px);
+box-shadow:1px solid rgba(255, 255, 255, 0.2);
+ max-width: 550px; 
+ margin: 0 auto; 
+ padding: 25px 40px; 
+border-radius: 25px;
+display: flex;
+ flex-direction: column;
+ align-items: center;
+ position: relative;
+}
+
+p {
+font-size: 0.9rem; 
+ line-height: 1.8; 
+color: #cbd5e1; 
+margin-bottom: 30px;
+ letter-spacing: 0.5px;
+
+}
+
+i{line-height: 1.6;
+ color: #cbd5e1; }
+
+
+
+.borde{
+position: absolute;
+ bottom: -8px; 
+ left: -300px; 
+width: 300px;
+ height: 20%;
+}
+.bordedos{
+ position: absolute;
+ bottom: auto; 
+ right: 40px; 
+ top: -5.8%; 
+width: 160px;
+ height: auto;
+
+
+}
+.bordetres{
+position: absolute;
+bottom: 0px; 
+right: -180px; 
+ width: 200px;
+ height: 12%;
+ top: 20%;
+}
+.bordec{
+ position: absolute;
+bottom: auto; 
+left: 20px; 
+top: -4.9%; 
+width: 140px;
+ height: auto;
+
+
+}
+.bordeci{
+position: absolute;
+ bottom: 0px; 
+left: -225px; 
+ width: 300px;
+ height: 15%;
+ top: 10%;
+
+}
+.bordedos img {
+ filter: drop-shadow(0 5px 15px rgba(0,0,0,0.5));
+} 
+
+.bordesix{
+  position: absolute;
+ bottom: 0%; 
+ right: -650px; 
+width: 150%;
+ height: 40%;
+}
+.bordese{
+position: absolute;
+ bottom: 0px; 
+left: -400px; 
+ width: 400px;
+ height: 20%;
+ top: 40%;
+
+}
